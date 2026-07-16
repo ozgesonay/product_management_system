@@ -1,0 +1,12 @@
+100,Oil,5 kg,25
+101,Milk,1 kg,30
+102,Milk,200 ml,50
+103,Egg,10 pieces,24
+104,Cottage Cheese,200 gr,15
+200,Lavender Liquid Soap,1 kg,10
+201,Rose Liquid Soap,1 kg,12
+202,Dalin Shampoo,400 gr,8
+203,Dalin Shampoo,600 gr,12
+204,Omo Washing Powder,7 kg,26
+205,Finish Dishwasher Detergent,78 pieces,18
+500,Water,50,30
